@@ -28,9 +28,8 @@ Although the challenge itself was fairly easy, it did open me up to a range of s
 ![project screenshot](./clipboard-landing-page%20screenshot.jpeg)
 
 ### Links
-
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: (https://github.com/daniel-17mg/clipboard-landing-page.git)
+- Live Site URL: (https://daniel-17mg.github.io/clipboard-landing-page/)
 
 ## My process
 
